@@ -45,7 +45,7 @@ A daily web-based guessing game called "Noodle" where players identify pasta sha
 
 <div align="center">
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alemulli&layout=compact&bg_color=0d1117&text_color=e6edf3)](https://github.com/anuraghazra/github-readme-stats) 
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=alemulli&layout=compact&bg_color=0d1117&text_color=e6edf3)](https://github.com/anuraghazra/github-readme-stats) 
 
 </div>
 
