@@ -27,9 +27,19 @@ I am a former teacher who decided to learn coding. Learning is what I am most pa
 
 - ⚡ Fun facts: ... I lick fossils (you can ask me about that, I swear there is a good explaination 🤪), I have traveled to see an active volcano eruption, and I love video games!
 
-- Sites I've contributed to or built while working for Leadpoint Digital ... <a href="https://www.social-synapses.com/" target="_blank">Social Synapses</a>, <a href="https://aafroanoke.org/" target="_blank">AAF Roanoke</a>, <a href="https://garrettdentistry.com/" target="_blank">Garrett Family Dentistry</a>.
+- Sites I've built and/or contributed to the design of while working for Leadpoint Digital ... <a href="https://www.social-synapses.com/" target="_blank">Social Synapses</a>, <a href="https://aafroanoke.org/" target="_blank">AAF Roanoke</a>, <a href="https://garrettdentistry.com/" target="_blank">Garrett Family Dentistry</a>.
 
 - Sites I've designed and built for clients as a freelancer ... <a href="https://www.vepetersen.com/" target="_blank">V.E. Petersen Co.</a>
+
+## Active/Live Personal Projects:
+
+<img width="1000" height="1000" alt="noodle-avatar-wordmark-ribbons" src="https://github.com/user-attachments/assets/61a0dcb6-d1ff-4243-a700-8d397de6f84e" />
+
+**Noo-dle**
+
+[https://noo-dle.com/](https://noo-dle.com/)
+
+A daily web-based guessing game called "Noodle" where players identify pasta shapes from partially revealed images.
 
 **Languages and Tools:**
 
