@@ -33,13 +33,21 @@ I am a former teacher who decided to learn coding. Learning is what I am most pa
 
 ## Active/Live Personal Projects:
 
-<img width="1000" height="1000" alt="noodle-avatar-wordmark-ribbons" src="https://github.com/user-attachments/assets/61a0dcb6-d1ff-4243-a700-8d397de6f84e" />
+<img width="300" height="300" alt="Noo-dle logo above three pasta ribbons" src="https://github.com/user-attachments/assets/61a0dcb6-d1ff-4243-a700-8d397de6f84e" />
 
 **Noo-dle**
 
 [https://noo-dle.com/](https://noo-dle.com/)
 
 A daily web-based guessing game called "Noodle" where players identify pasta shapes from partially revealed images.
+
+<img width="300" height="300" alt="DART logo below a dartboard with colored segments" src="./dart.png" />
+
+**DART**
+
+[https://alemulli.github.io/mathpuzzle/](https://alemulli.github.io/mathpuzzle/)
+
+A dartboard math puzzle inspired by the game Blue Prince. Work out what the lit colors mean, solve the equation hidden on the board, and hit the right number to build your streak. The puzzles get harder as your best streak grows.
 
 **Languages and Tools:**
 
