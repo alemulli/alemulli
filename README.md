@@ -39,7 +39,7 @@ I am a former teacher who decided to learn coding. Learning is what I am most pa
 
 [https://noo-dle.com/](https://noo-dle.com/)
 
-A daily web-based guessing game called "Noodle" where players identify pasta shapes from partially revealed images.
+A daily web-based guessing game called "Noo-dle" where players identify pasta shapes from partially revealed images.
 
 <a href="https://alemulli.github.io/mathpuzzle/"><img width="500" alt="DART logo beside a dartboard with colored segments" src="./dart-banner.png" /></a>
 
