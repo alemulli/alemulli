@@ -21,13 +21,15 @@ I am a former teacher who decided to learn coding. Learning is what I am most pa
 
 <!-- I have recently graduated from the Virginia Tech Coding Bootcamp powered by Fullstack Academy. While I still fully intend to continue learning independently, I am now looking for my place in the field. My goal is to utilize my newfound programming skills while also leveraging the skills I developed in the multifaceted and demanding education environment. -->
 
-- 🌱 I’m currently learning ... Wordpress, php, timber, twig for my work at Leadpoint Digital. CS-50 from Harvard in my spare time. 
+<!-- - 🌱 I’m currently learning ... Wordpress, php, timber, twig for my work at Leadpoint Digital. CS-50 from Harvard in my spare time.  -->
 
 <!-- - 📫 How to reach me: ... You can reach me on <a href="https://www.linkedin.com/in/alexa-mullin/" target="_blank">LinkedIn</a>, I am currently looking for full-time work.  -->
 
 - ⚡ Fun facts: ... I lick fossils (you can ask me about that, I swear there is a good explaination 🤪), I have traveled to see an active volcano eruption, and I love video games!
 
-- Sites I've contributed to or built while working for Leadpoint Digital ... <a href="https://xapt.com/" target="_blank">XAPT</a>, <a href="https://aafroanoke.org/" target="_blank">AAF Roanoke</a>, <a href="https://ramprb.com/" target="_blank">RAMP</a>, <a href="https://espanol.yanceybros.com/" target="_blank">Yancey Bros Spanish Site</a>. 
+- Sites I've contributed to or built while working for Leadpoint Digital ... <a href="https://www.social-synapses.com/" target="_blank">Social Synapses</a>, <a href="https://aafroanoke.org/" target="_blank">AAF Roanoke</a>, <a href="https://garrettdentistry.com/" target="_blank">Garrett Family Dentistry</a>.
+
+- Sites I've designed and built for clients as a freelancer ... <a href="https://www.vepetersen.com/" target="_blank">V.E. Petersen Co.</a>
 
 **Languages and Tools:**
 
