@@ -33,7 +33,7 @@ I am a former teacher who decided to learn coding. Learning is what I am most pa
 
 ## Active/Live Personal Projects:
 
-<img width="300" height="300" alt="Noo-dle logo above three pasta ribbons" src="https://github.com/user-attachments/assets/61a0dcb6-d1ff-4243-a700-8d397de6f84e" />
+<a href="https://noo-dle.com/"><img width="500" alt="Noo-dle logo above three pasta ribbons" src="./noo-dle.png" /></a>
 
 **Noo-dle**
 
@@ -41,7 +41,7 @@ I am a former teacher who decided to learn coding. Learning is what I am most pa
 
 A daily web-based guessing game called "Noodle" where players identify pasta shapes from partially revealed images.
 
-<img width="300" height="300" alt="DART logo below a dartboard with colored segments" src="./dart.png" />
+<a href="https://alemulli.github.io/mathpuzzle/"><img width="500" alt="DART logo beside a dartboard with colored segments" src="./dart.png" /></a>
 
 **DART**
 
